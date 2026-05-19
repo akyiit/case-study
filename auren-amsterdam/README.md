@@ -55,25 +55,13 @@ The project includes route-level metadata, canonical URLs, sitemap generation, n
 
 ## Screenshots
 
-Add public-safe screenshots here. Avoid screenshots that show admin panels, customer data, private emails, API tokens, or internal dashboards.
-
-```text
-images/
-  homepage.png
-  collection.png
-  product-page.png
-  cart.png
-  checkout-preview.png
-  email-preview.png
-```
-
-Example markdown once images are added:
-
-```md
 ![Homepage](./images/homepage.png)
+
+![Collection page](./images/collection.png)
+
 ![Product page](./images/product-page.png)
-![Cart](./images/cart.png)
-```
+
+![Mobile product page](./images/product-mobile.png)
 
 ## Outcome
 
@@ -89,4 +77,3 @@ Example markdown once images are added:
 - Do not include `.env` files, tokens, Shopify admin screenshots, or customer/order data.
 - Use only public-safe product and storefront screenshots.
 - Keep the live site link optional until the client approves public launch.
-
